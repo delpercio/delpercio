@@ -11,6 +11,8 @@
 
 Senior Systems Application Developer at 3Cloud Solutions focused on Microsoft Azure, workflow automation, operational optimization, and enterprise business systems.
 
+[LinkedIn](https://www.linkedin.com/in/stevendelpercio) · [Portfolio](https://www.delpercio.dev)
+
 I build production-grade software that connects business operations with reliable, maintainable cloud systems. My work sits at the intersection of Azure application development, internal tooling, process automation, SQL-backed systems, and cross-functional operations: turning real-world workflows into software that is easier to run, observe, and improve.
 
 Before moving into software, I spent nearly a decade leading retail operations, teams, hiring, safety programs, financial controls, and process execution. That background shapes how I build today: I care about technical quality, but I also care that the system solves the actual business problem and works for the people who depend on it.
