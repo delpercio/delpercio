@@ -1,16 +1,48 @@
+```text
+ ____  _                         ____       _                      _
+/ ___|| |_ _____   _____ _ __   |  _ \  ___| |_ __   ___ _ __ ___(_) ___
+\___ \| __/ _ \ \ / / _ \ '_ \  | | | |/ _ \ | '_ \ / _ \ '__/ __| |/ _ \
+ ___) | ||  __/\ V /  __/ | | | | |_| |  __/ | |_) |  __/ | | (__| | (_) |
+|____/ \__\___| \_/ \___|_| |_| |____/ \___|_| .__/ \___|_|  \___|_|\___/
+                                             |_|
+```
+
 # Steven Delpercio
 
-Senior Systems Application Developer focused on Azure, workflow automation, and enterprise systems integration.
+Senior Systems Application Developer at 3Cloud Solutions focused on Microsoft Azure, workflow automation, operational optimization, and enterprise business systems.
 
-I build practical software that connects business operations with reliable, maintainable systems. My work sits at the intersection of cloud applications, internal tooling, process automation, and operational optimization: taking messy real-world workflows and turning them into software that is easier to run, observe, and improve.
+I build production-grade software that connects business operations with reliable, maintainable cloud systems. My work sits at the intersection of Azure application development, internal tooling, process automation, SQL-backed systems, and cross-functional operations: turning real-world workflows into software that is easier to run, observe, and improve.
+
+Before moving into software, I spent nearly a decade leading retail operations, teams, hiring, safety programs, financial controls, and process execution. That background shapes how I build today: I care about technical quality, but I also care that the system solves the actual business problem and works for the people who depend on it.
 
 ## What I Work On
 
 - Azure-based applications, integrations, and automation
-- Workflow systems that reduce manual operational effort
-- Internal tools for teams that need clarity, speed, and reliability
-- SQL-backed business applications and reporting workflows
-- Full-stack software that favors simple architecture and durable execution
+- Enterprise business systems for internal teams
+- Workflow automation that reduces manual operational effort
+- SQL-backed applications, reporting workflows, and data-driven tools
+- Developer mentorship around practical adoption of new technologies
+- Full-stack software that favors clear architecture and durable execution
+
+## Background
+
+- Senior Application Developer - Business Systems at 3Cloud
+- Former Application Developer at 3Cloud
+- Full-Stack Engineer Certification from Kenzie Academy
+- Microsoft Certified: Azure Fundamentals
+- Microsoft Certified: Azure Data Fundamentals
+- Microsoft Certified: Azure AI Fundamentals
+- Microsoft Certified: Power Platform Fundamentals
+
+## Core Strengths
+
+- Microsoft Azure
+- Microsoft SQL Server
+- Object-oriented programming
+- Agile delivery
+- Workflow automation
+- Operational analysis and process improvement
+- Cross-functional communication and leadership
 
 ## How I Build
 
