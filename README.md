@@ -1,53 +1,31 @@
-```text
-   _____ __                          ____       __                     _     
-  / ___// /____ _   _____  ____     / __ \___  / /___  ___  __________(_)___ 
-  \__ \/ __/ _ \ | / / _ \/ __ \   / / / / _ \/ / __ \/ _ \/ ___/ ___/ / __ \
- ___/ / /_/  __/ |/ /  __/ / / /  / /_/ /  __/ / /_/ /  __/ /  / /__/ / /_/ /
-/____/\__/\___/|___/\___/_/ /_/  /_____/\___/_/ .___/\___/_/   \___/_/\____/ 
-                                             /_/                             
-```
+<a href="https://delpercio.dev"><img src="art/hero.webp" width="100%" alt="ASCII art in full color: the name Steven Delpercio above Pittsburgh at dusk, with a gold bridge, lit towers, the river, and a hiker on a rock ledge looking at the city."></a>
 
-# Steven Delpercio
+I build automations, business apps, integrations and AI tools that take repetitive work off people. Senior Application Developer, Business Systems at **3Cloud**, based in Uniontown, Pennsylvania, south of Pittsburgh.
 
-Senior Systems Application Developer at 3Cloud Solutions focused on Microsoft Azure, workflow automation, operational optimization, and enterprise business systems.
+**[delpercio.dev](https://delpercio.dev)** · **[LinkedIn](https://www.linkedin.com/in/stevendelpercio)**
 
-[LinkedIn](https://www.linkedin.com/in/stevendelpercio) · [Portfolio](https://www.delpercio.dev)
+I ran retail stores for almost ten years before I wrote software: payroll budgets, hiring, onboarding, compliance audits, safety programs. I know what it's like to be the person a bad system makes extra work for. In 2020 I moved into software, and I've designed and built business systems ever since.
 
-I build production-grade software that connects business operations with reliable, maintainable cloud systems. My work sits at the intersection of Azure application development, internal tooling, process automation, SQL-backed systems, and cross-functional operations: turning real-world workflows into software that is easier to run, observe, and improve.
+### What I build
 
-Before moving into software, I spent nearly a decade leading retail operations, teams, hiring, safety programs, financial controls, and process execution. That background shapes how I build today: I care about technical quality, but I also care that the system solves the actual business problem and works for the people who depend on it.
+- **Process automation**: Requests, approvals and handoffs that route themselves, with a status anyone can check
+- **Business apps**: Internal tools for the work off-the-shelf software handles badly
+- **Systems integration**: Applications that share data directly, so nobody retypes it
+- **Applied AI**: Working prototypes on real documents and data, with a person checking the output where it matters
+- **AI governance**: Which tools to approve, who gets them, what data they can touch, and reporting on how they're used
 
-## What I Work On
+Most of my repositories are private. [delpercio.dev](https://delpercio.dev) covers the services I offer, the problems I fix and how I work.
 
-- Azure-based applications, integrations, and automation
-- Enterprise business systems for internal teams
-- Workflow automation that reduces manual operational effort
-- SQL-backed applications, reporting workflows, and data-driven tools
-- Developer mentorship around practical adoption of new technologies
-- Full-stack software that favors clear architecture and durable execution
+### What I work with
 
-## Background
+**Cloud and AI** · Microsoft Azure, Azure AI services, Microsoft Copilot, Claude<br>
+**Automation and apps** · Power Automate, Power Apps, Microsoft 365, Entra ID, Salesforce<br>
+**Code and data** · JavaScript, TypeScript, React, Python, PowerShell, SQL Server, Postgres
 
-- Senior Application Developer - Business Systems at 3Cloud
-- Former Application Developer at 3Cloud
-- Full-Stack Engineer Certification from Kenzie Academy
-- Microsoft Certified: Azure Fundamentals
-- Microsoft Certified: Azure Data Fundamentals
-- Microsoft Certified: Azure AI Fundamentals
-- Microsoft Certified: Power Platform Fundamentals
+**Certified** · Azure Fundamentals, Azure AI Fundamentals, Azure Data Fundamentals, Power Platform Fundamentals, and Full-Stack Engineering from Kenzie Academy
 
-## Core Strengths
+### Away from the keyboard
 
-- Microsoft Azure
-- Microsoft SQL Server
-- Object-oriented programming
-- Agile delivery
-- Workflow automation
-- Operational analysis and process improvement
-- Cross-functional communication and leadership
+Trail running, snowboarding, making music and playing games. Long trail races take the same patience as building systems that have to keep running for years.
 
-## How I Build
-
-I care about software that survives contact with production. That means clear interfaces, defensive error handling, useful logs, maintainable code, and systems that are easy for other people to understand after the first version ships.
-
-Current interests include cloud-native development, AI-assisted operations, developer tooling, and automation that gives teams more leverage without adding unnecessary complexity.
+<sub>The picture up top is 32,928 characters of colored text, painted by <a href="art/hero.py">a Python script</a>. Click through to the <a href="art/hero.webp">full-size version</a> to read it.</sub>
